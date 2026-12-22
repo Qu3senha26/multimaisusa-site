@@ -1,10 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://multimaisusa.com/</loc><lastmod>2026-12-22</lastmod></url>
-<url><loc>https://multimaisusa.com/blog/</loc><lastmod>2026-12-22</lastmod></url>
-<url><loc>https://multimaisusa.com/blog/consorcio-de-imovel-morando-nos-eua/</loc><lastmod>2026-12-22</lastmod></url>
-<url><loc>https://multimaisusa.com/blog/consorcio-ou-financiamento/</loc><lastmod>2026-12-22</lastmod></url>
-<url><loc>https://multimaisusa.com/blog/lance-no-consorcio/</loc><lastmod>2026-12-22</lastmod></url>
-<url><loc>https://multimaisusa.com/blog/quanto-custa-um-consorcio/</loc><lastmod>2026-12-22</lastmod></url>
-<url><loc>https://multimaisusa.com/privacidade/</loc><lastmod>2026-12-22</lastmod></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<url><loc>https://multimaisusa.com/</loc><lastmod>2026-12-22</lastmod><xhtml:link rel="alternate" hreflang="pt-BR" href="https://multimaisusa.com/"/><xhtml:link rel="alternate" hreflang="en" href="https://multimaisusa.com/en/"/></url>
+<url><loc>https://multimaisusa.com/en/</loc><lastmod>2026-12-22</lastmod><xhtml:link rel="alternate" hreflang="pt-BR" href="https://multimaisusa.com/"/><xhtml:link rel="alternate" hreflang="en" href="https://multimaisusa.com/en/"/></url>
+<url><loc>https://multimaisusa.com/blog/</loc><lastmod>2026-12-22</lastmod><xhtml:link rel="alternate" hreflang="pt-BR" href="https://multimaisusa.com/blog/"/><xhtml:link rel="alternate" hreflang="en" href="https://multimaisusa.com/en/blog/"/></url>
+<url><loc>https://multimaisusa.com/en/blog/</loc><lastmod>2026-12-22</lastmod><xhtml:link rel="alternate" hreflang="pt-BR" href="https://multimaisusa.com/blog/"/><xhtml:link rel="alternate" hreflang="en" href="https://multimaisusa.com/en/blog/"/></url>
+<url><loc>https://multimaisusa.com/blog/consorcio-de-imovel-morando-nos-eua/</loc><lastmod>2026-12-22</lastmod><xhtml:link rel="alternate" hreflang="pt-BR" href="https://multimaisusa.com/blog/consorcio-de-imovel-morando-nos-eua/"/><xhtml:link rel="alternate" hreflang="en" href="https://multimaisusa.com/en/blog/consorcio-de-imovel-morando-nos-eua/"/></url>
+<url><loc>https://multimaisusa.com/en/blog/consorcio-de-imovel-morando-nos-eua/</loc><lastmod>2026-12-22</lastmod><xhtml:link rel="alternate" hreflang="pt-BR" href="https://multimaisusa.com/blog/consorcio-de-imovel-morando-nos-eua/"/><xhtml:link rel="alternate" hreflang="en" href="https://multimaisusa.com/en/blog/consorcio-de-imovel-morando-nos-eua/"/></url>
+<url><loc>https://multimaisusa.com/blog/consorcio-ou-financiamento/</loc><lastmod>2026-12-22</lastmod><xhtml:link rel="alternate" hreflang="pt-BR" href="https://multimaisusa.com/blog/consorcio-ou-financiamento/"/><xhtml:link rel="alternate" hreflang="en" href="https://multimaisusa.com/en/blog/consorcio-ou-financiamento/"/></url>
+<url><loc>https://multimaisusa.com/en/blog/consorcio-ou-financiamento/</loc><lastmod>2026-12-22</lastmod><xhtml:link rel="alternate" hreflang="pt-BR" href="https://multimaisusa.com/blog/consorcio-ou-financiamento/"/><xhtml:link rel="alternate" hreflang="en" href="https://multimaisusa.com/en/blog/consorcio-ou-financiamento/"/></url>
+<url><loc>https://multimaisusa.com/blog/lance-no-consorcio/</loc><lastmod>2026-12-22</lastmod><xhtml:link rel="alternate" hreflang="pt-BR" href="https://multimaisusa.com/blog/lance-no-consorcio/"/><xhtml:link rel="alternate" hreflang="en" href="https://multimaisusa.com/en/blog/lance-no-consorcio/"/></url>
+<url><loc>https://multimaisusa.com/en/blog/lance-no-consorcio/</loc><lastmod>2026-12-22</lastmod><xhtml:link rel="alternate" hreflang="pt-BR" href="https://multimaisusa.com/blog/lance-no-consorcio/"/><xhtml:link rel="alternate" hreflang="en" href="https://multimaisusa.com/en/blog/lance-no-consorcio/"/></url>
+<url><loc>https://multimaisusa.com/blog/quanto-custa-um-consorcio/</loc><lastmod>2026-12-22</lastmod><xhtml:link rel="alternate" hreflang="pt-BR" href="https://multimaisusa.com/blog/quanto-custa-um-consorcio/"/><xhtml:link rel="alternate" hreflang="en" href="https://multimaisusa.com/en/blog/quanto-custa-um-consorcio/"/></url>
+<url><loc>https://multimaisusa.com/en/blog/quanto-custa-um-consorcio/</loc><lastmod>2026-12-22</lastmod><xhtml:link rel="alternate" hreflang="pt-BR" href="https://multimaisusa.com/blog/quanto-custa-um-consorcio/"/><xhtml:link rel="alternate" hreflang="en" href="https://multimaisusa.com/en/blog/quanto-custa-um-consorcio/"/></url>
+<url><loc>https://multimaisusa.com/privacidade/</loc><lastmod>2026-12-22</lastmod><xhtml:link rel="alternate" hreflang="pt-BR" href="https://multimaisusa.com/privacidade/"/><xhtml:link rel="alternate" hreflang="en" href="https://multimaisusa.com/en/privacy/"/></url>
+<url><loc>https://multimaisusa.com/en/privacy/</loc><lastmod>2026-12-22</lastmod><xhtml:link rel="alternate" hreflang="pt-BR" href="https://multimaisusa.com/privacidade/"/><xhtml:link rel="alternate" hreflang="en" href="https://multimaisusa.com/en/privacy/"/></url>
 </urlset>
