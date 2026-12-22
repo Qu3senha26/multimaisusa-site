@@ -108,20 +108,21 @@ HOME_PAIRS = [
 ('<span class="eyebrow">Simulação gratuita</span>','<span class="eyebrow">Free simulation</span>'),
 ('<h2 style="margin-top:18px;color:#fff">Receba a sua simulação <em class="gold">personalizada.</em></h2>','<h2 style="margin-top:18px;color:#fff">Get your <em class="gold">personalized</em> simulation.</h2>'),
 ('<p class="lead" style="margin-top:22px">Conte o básico e a gente responde no WhatsApp com a parcela, a taxa de administração e o prazo, tudo por escrito e sem compromisso.</p>','<p class="lead" style="margin-top:22px">Tell us the basics and we\'ll reply on WhatsApp with the installment, administration fee and term, all in writing and with no obligation.</p>'),
-('<b>Leva 30 segundos.</b> Só quatro informações.','<b>Takes 30 seconds.</b> Just four details.'),
+('<b>Leva 30 segundos.</b> Só o básico.','<b>Takes 30 seconds.</b> Just the basics.'),
 ('<b>Resposta em português,</b> por quem entende a vida aqui.','<b>Answers in English or Portuguese,</b> from people who know life here.'),
 ('<b>Sem spam.</b> Seus dados servem só para responder você.','<b>No spam.</b> Your details are only used to answer you.'),
 ('<h3>Quero minha simulação</h3>','<h3>Get my simulation</h3>'),
 ('<p class="sub">Grátis e sem compromisso.</p>','<p class="sub">Free, no obligation.</p>'),
-('<span>Seu nome</span><input name="nome" autocomplete="name" required placeholder="Nome e sobrenome">','<span>Your name</span><input name="nome" autocomplete="name" required placeholder="First and last name">'),
+('<span>Seu nome</span><input name="name" autocomplete="name" required placeholder="Nome e sobrenome">','<span>Your name</span><input name="name" autocomplete="name" required placeholder="First and last name">'),
+('<span>E-mail <small>(opcional)</small></span><input name="email" type="email" autocomplete="email" placeholder="voce@email.com"','<span>Email <small>(optional)</small></span><input name="email" type="email" autocomplete="email" placeholder="you@email.com"'),
 ('<span>Estado onde mora</span>','<span>State you live in</span>'),
 ('<option value="">Escolha</option>\n            <option>Connecticut</option>','<option value="">Choose</option>\n            <option>Connecticut</option>'),
 ('<option>Outro estado</option>','<option>Other state</option>'),
 ('<span>Carta de crédito</span>\n          <select','<span>Credit letter</span>\n          <select'),
 ('<option value="">Escolha</option>\n            <option>R$ 100 mil</option><option>R$ 200 mil</option><option>R$ 300 mil</option><option>R$ 400 mil</option><option>R$ 500 mil</option><option>R$ 800 mil</option><option>R$ 1 milhão</option><option>Ainda não sei</option>',
  '<option value="">Choose</option>\n            <option>R$ 100k</option><option>R$ 200k</option><option>R$ 300k</option><option>R$ 400k</option><option>R$ 500k</option><option>R$ 800k</option><option>R$ 1 million</option><option>Not sure yet</option>'),
-('<span>Autorizo a Multi+ USA a usar estes dados para responder ao meu pedido, conforme a <a href="privacidade/">Política de Privacidade</a>.</span>','<span>I allow Multi+ USA to use these details to answer my request, under the <a href="privacy/">Privacy Policy</a>.</span>'),
-('<button class="btn btn-gold" type="submit">Receber minha simulação','<button class="btn btn-gold" type="submit">Get my simulation'),
+('<span>Autorizo a Multi+ USA a usar estes dados para responder ao meu pedido e entrar em contato pelo WhatsApp, telefone ou e-mail, conforme a <a href="privacidade/">Política de Privacidade</a>.</span>','<span>I allow Multi+ USA to use these details to answer my request and contact me by WhatsApp, phone or email, under the <a href="privacy/">Privacy Policy</a>.</span>'),
+('<button class="btn btn-gold" type="button" id="leadBtn">Receber minha simulação','<button class="btn btn-gold" type="button" id="leadBtn">Get my simulation'),
 ('<p class="fine">Ao enviar, o WhatsApp abre com o seu pedido pronto para mandar.</p>','<p class="fine">When you submit, WhatsApp opens with your request ready to send.</p>'),
 ('<div><span class="eyebrow">Blog</span><h2>Para decidir <em>com calma.</em></h2></div>','<div><span class="eyebrow">Blog</span><h2>Decide <em>with confidence.</em></h2></div>'),
 ('<p>Guias diretos, em português, para quem mora nos EUA e quer entender o consórcio antes de entrar. <a href="blog/">Ver todos os artigos</a></p>','<p>Straightforward guides for people in the US who want to understand a consórcio before joining. <a href="blog/">See all articles</a></p>'),
@@ -163,8 +164,8 @@ HOME_PAIRS = [
 ('wa("Olá! Fiz a simulação no site da Multi+ USA: carta de crédito de R$ "+brl(row[0],0)+", meia parcela de R$ "+brl(row[1],2)+" (cerca de US$ "+usd+"/mês). Quero receber a simulação completa.")',
  'wa("Hi! I used the simulator on the Multi+ USA website: credit letter of R$ "+brl(row[0],0)+", half installment of R$ "+brl(row[1],2)+" (about US$ "+usd+"/month). I would like the full simulation.")'),
 ('origem:"multimaisusa.com"','origem:"multimaisusa.com/en"'),
-('wa("Olá! Quero uma simulação de consórcio de imóvel.\\n\\nNome: "+d.nome+"\\nWhatsApp: "+d.whatsapp+"\\nMoro em: "+d.estado+"\\nCarta de crédito: "+d.credito)',
- 'wa("Hi! I would like a real estate consórcio simulation.\\n\\nName: "+d.nome+"\\nWhatsApp: "+d.whatsapp+"\\nI live in: "+d.estado+"\\nCredit letter: "+d.credito)'),
+('var msg="Olá! Quero uma simulação de consórcio de imóvel.\\n\\nNome: "+d.nome+"\\nWhatsApp: "+d.whatsapp+(d.email?"\\nE-mail: "+d.email:"")+"\\nMoro em: "+d.estado+"\\nCarta de crédito: "+d.credito;',
+ 'var msg="Hi! I would like a real estate consórcio simulation.\\n\\nName: "+d.nome+"\\nWhatsApp: "+d.whatsapp+(d.email?"\\nEmail: "+d.email:"")+"\\nI live in: "+d.estado+"\\nCredit letter: "+d.credito;'),
 ]
 
 PRIVACY_EN = """<!DOCTYPE html>
@@ -189,11 +190,11 @@ PRIVACY_EN = """<!DOCTYPE html>
 <h1>Privacy Policy</h1>
 <p>Updated December 22, 2026.</p>
 <h2>What we collect</h2>
-<p>When you ask for a simulation, we collect what you enter: your name, WhatsApp number, the state you live in and the credit letter amount you have in mind. If you message us on WhatsApp, we also receive the messages you send.</p>
+<p>When you ask for a simulation, we collect what you enter: your name, WhatsApp number, email (if you give it), the state you live in and the credit letter amount you have in mind. We also record basic visit information, such as the page you came from, to know which ads and pages bring requests. If you message us on WhatsApp, we also receive the messages you send.</p>
 <h2>How we use it</h2>
 <p>We use this information only to answer your request, prepare your simulation and follow up on your consórcio proposal if you decide to go ahead. We do not sell or rent your information.</p>
 <h2>Who we share it with</h2>
-<p>If you decide to sign up, the information needed for the proposal is sent to the consórcio administrator. We also use messaging tools, such as WhatsApp, to talk with you.</p>
+<p>If you decide to sign up, the information needed for the proposal is sent to the consórcio administrator. We store requests in our customer management system (GoHighLevel) and use messaging tools, such as WhatsApp, phone and email, to talk with you.</p>
 <h2>How long we keep it</h2>
 <p>We keep your information while we are helping you or have a relationship with you, and for as long as the law requires.</p>
 <h2>Your rights</h2>

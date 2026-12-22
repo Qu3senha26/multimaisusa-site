@@ -84,6 +84,7 @@ def foot(lang, home, up, wa_key="wa_blog"):
 <a class="wa-float" href="{WA}{quote(t[wa_key])}" aria-label="{t['talk']}"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.6 14.2c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.1-1.9-.1-.4-.1-1-.3-1.7-.6-3-1.3-4.9-4.3-5-4.5-.1-.2-1.2-1.6-1.2-3s.8-2.2 1-2.5c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .7.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.5.5c-.2.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.2.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.6.3.1.3.1.8-.2 1.6z"/></svg></a>
 <div class="mbar"><a class="btn btn-line" href="{home}#simulador">{t['simular']}</a><a class="btn btn-gold" href="{WA}{quote(t[wa_key])}">WhatsApp</a></div>
 <script>(function(){{var n=document.getElementById("nav"),b=document.getElementById("menuBtn");b.addEventListener("click",function(){{var o=n.classList.toggle("open");b.setAttribute("aria-expanded",o)}})}})();</script>
+<script src="https://docs.flydigitalmkt.com/js/external-tracking.js" data-tracking-id="tk_1880ce569cae40448381d5aa2281cbd0" defer></script>
 </body>
 </html>
 """

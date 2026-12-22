@@ -251,7 +251,7 @@
       <h2 style="margin-top:18px;color:#fff">Receba a sua simulação <em class="gold">personalizada.</em></h2>
       <p class="lead" style="margin-top:22px">Conte o básico e a gente responde no WhatsApp com a parcela, a taxa de administração e o prazo, tudo por escrito e sem compromisso.</p>
       <ul class="lead-points">
-        <li><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l4 4 10-10"/></svg></span><span><b>Leva 30 segundos.</b> Só quatro informações.</span></li>
+        <li><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l4 4 10-10"/></svg></span><span><b>Leva 30 segundos.</b> Só o básico.</span></li>
         <li><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l4 4 10-10"/></svg></span><span><b>Resposta em português,</b> por quem entende a vida aqui.</span></li>
         <li><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l4 4 10-10"/></svg></span><span><b>Sem spam.</b> Seus dados servem só para responder você.</span></li>
       </ul>
@@ -259,8 +259,11 @@
     <form class="form rv" id="leadForm" novalidate>
       <h3>Quero minha simulação</h3>
       <p class="sub">Grátis e sem compromisso.</p>
-      <label class="field"><span>Seu nome</span><input name="nome" autocomplete="name" required placeholder="Nome e sobrenome"></label>
-      <label class="field"><span>WhatsApp</span><input name="whatsapp" type="tel" autocomplete="tel" required placeholder="(000) 000-0000" inputmode="tel"></label>
+      <label class="field"><span>Seu nome</span><input name="name" autocomplete="name" required placeholder="Nome e sobrenome"></label>
+      <div class="two">
+        <label class="field"><span>WhatsApp</span><input name="phone" type="tel" autocomplete="tel" required placeholder="(000) 000-0000" inputmode="tel"></label>
+        <label class="field"><span>E-mail <small>(opcional)</small></span><input name="email" type="email" autocomplete="email" placeholder="voce@email.com" inputmode="email"></label>
+      </div>
       <div class="two">
         <label class="field"><span>Estado onde mora</span>
           <select name="estado" required>
@@ -273,9 +276,10 @@
             <option>R$ 100 mil</option><option>R$ 200 mil</option><option>R$ 300 mil</option><option>R$ 400 mil</option><option>R$ 500 mil</option><option>R$ 800 mil</option><option>R$ 1 milhão</option><option>Ainda não sei</option>
           </select></label>
       </div>
-      <label class="consent"><input type="checkbox" name="ok" required><span>Autorizo a Multi+ USA a usar estes dados para responder ao meu pedido, conforme a <a href="privacidade/">Política de Privacidade</a>.</span></label>
+      <label class="consent"><input type="checkbox" name="ok" required><span>Autorizo a Multi+ USA a usar estes dados para responder ao meu pedido e entrar em contato pelo WhatsApp, telefone ou e-mail, conforme a <a href="privacidade/">Política de Privacidade</a>.</span></label>
       <input class="hp" name="site" tabindex="-1" autocomplete="off" aria-hidden="true">
-      <button class="btn btn-gold" type="submit">Receber minha simulação
+      <button type="submit" hidden tabindex="-1" aria-hidden="true"></button>
+      <button class="btn btn-gold" type="button" id="leadBtn">Receber minha simulação
         <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10h12M11 5l5 5-5 5"/></svg></button>
       <p class="fine">Ao enviar, o WhatsApp abre com o seu pedido pronto para mandar.</p>
     </form>
@@ -382,17 +386,26 @@
   r.addEventListener("input",upd);upd();
 
   // lead form
-  var f=document.getElementById("leadForm");
+  // Valid leads go through a real "submit" event so GoHighLevel External Tracking (script at the end of the page) records them.
+  var f=document.getElementById("leadForm"),F=function(n){return f.elements[n]},sending=false;
+  function valid(){
+    var ok=true;
+    ["name","phone","estado","credito"].forEach(function(n){var el=F(n),bad=!el.value.trim()||(n==="phone"&&el.value.replace(/\D/g,"").length<10);el.closest(".field").classList.toggle("err",bad);if(bad&&ok){el.focus();ok=false}});
+    var em=F("email");if(ok&&em.value.trim()&&!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em.value.trim())){em.closest(".field").classList.add("err");em.focus();ok=false}else em.closest(".field").classList.remove("err");
+    if(ok&&!F("ok").checked){F("ok").focus();ok=false}
+    return ok;
+  }
+  function go(){if(F("site").value||!valid())return;if(f.requestSubmit)f.requestSubmit();else f.dispatchEvent(new Event("submit",{cancelable:true,bubbles:true}))}
+  document.getElementById("leadBtn").addEventListener("click",go);
+  f.addEventListener("keydown",function(e){if(e.key==="Enter"&&e.target.tagName==="INPUT"&&e.target.type!=="checkbox"){e.preventDefault();go()}});
   f.addEventListener("submit",function(e){
     e.preventDefault();
-    if(f.site.value)return;
-    var ok=true;
-    ["nome","whatsapp","estado","credito"].forEach(function(n){var el=f[n],bad=!el.value.trim()||(n==="whatsapp"&&el.value.replace(/\D/g,"").length<10);el.closest(".field").classList.toggle("err",bad);if(bad&&ok){el.focus();ok=false}});
-    if(ok&&!f.ok.checked){f.ok.focus();ok=false}
-    if(!ok)return;
-    var d={nome:f.nome.value.trim(),whatsapp:f.whatsapp.value.trim(),estado:f.estado.value,credito:f.credito.value,origem:"multimaisusa.com"};
+    if(sending||F("site").value||!valid())return;
+    sending=true;
+    var d={nome:F("name").value.trim(),whatsapp:F("phone").value.trim(),email:F("email").value.trim(),estado:F("estado").value,credito:F("credito").value,origem:"multimaisusa.com"};
     if(LEAD_WEBHOOK){try{fetch(LEAD_WEBHOOK,{method:"POST",mode:"no-cors",headers:{"Content-Type":"application/json"},body:JSON.stringify(d),keepalive:true})}catch(x){}}
-    location.href=wa("Olá! Quero uma simulação de consórcio de imóvel.\n\nNome: "+d.nome+"\nWhatsApp: "+d.whatsapp+"\nMoro em: "+d.estado+"\nCarta de crédito: "+d.credito);
+    var msg="Olá! Quero uma simulação de consórcio de imóvel.\n\nNome: "+d.nome+"\nWhatsApp: "+d.whatsapp+(d.email?"\nE-mail: "+d.email:"")+"\nMoro em: "+d.estado+"\nCarta de crédito: "+d.credito;
+    setTimeout(function(){location.href=wa(msg);sending=false},700);
   });
 
   // reveal
@@ -403,5 +416,6 @@
   document.getElementById("yr").textContent=new Date().getFullYear();
 })();
 </script>
+<script src="https://docs.flydigitalmkt.com/js/external-tracking.js" data-tracking-id="tk_1880ce569cae40448381d5aa2281cbd0" defer></script>
 </body>
 </html>
