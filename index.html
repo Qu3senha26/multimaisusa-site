@@ -28,7 +28,7 @@
 {"@type":"FinancialService","@id":"https://multimaisusa.com/#org","name":"Multi+ USA","alternateName":"Multimais USA","url":"https://multimaisusa.com/","logo":"https://multimaisusa.com/assets/logo-color-web.png","image":"https://multimaisusa.com/og.jpg","telephone":"+1-475-206-9136","areaServed":{"@type":"Country","name":"United States"},"availableLanguage":["pt-BR","en"],"address":{"@type":"PostalAddress","addressLocality":"Brookfield","addressRegion":"CT","addressCountry":"US"},"sameAs":["https://www.instagram.com/multimaisusa/"],"description":"Atendimento nos EUA, em português, para consórcio de imóveis no Brasil."},
 {"@type":"FAQPage","mainEntity":[
 {"@type":"Question","name":"Posso fazer consórcio morando nos Estados Unidos?","acceptedAnswer":{"@type":"Answer","text":"Sim. A proposta, a assinatura e o acompanhamento são feitos a distância. Na simulação a gente confirma com a administradora os documentos pedidos para o seu caso."}},
-{"@type":"Question","name":"Consórcio tem juros?","acceptedAnswer":{"@type":"Answer","text":"Não. O custo do consórcio é a taxa de administração, diluída nas parcelas e informada no contrato antes de você assinar."}},
+{"@type":"Question","name":"Consórcio tem juros?","acceptedAnswer":{"@type":"Answer","text":"Não. Os custos do consórcio são a taxa de administração e o fundo de reserva, diluídos nas parcelas e informados no contrato antes de você assinar."}},
 {"@type":"Question","name":"Quando eu recebo a carta de crédito?","acceptedAnswer":{"@type":"Answer","text":"Na contemplação, que acontece todo mês por sorteio ou por lance. Ninguém pode garantir a data. Dar um lance pode antecipar."}},
 {"@type":"Question","name":"O que é a meia parcela?","acceptedAnswer":{"@type":"Answer","text":"Até ser contemplado, você paga metade da parcela. Depois da contemplação, a parcela é recalculada sobre o saldo que falta pagar."}}
 ]}
@@ -53,6 +53,7 @@
       <a href="#simulador">Simulador</a>
       <a href="#como-funciona">Como funciona</a>
       <a href="#duvidas">Dúvidas</a>
+      <a href="blog/">Blog</a>
       <a class="btn btn-gold" href="#simulacao">Quero minha simulação</a>
     </nav>
     <button class="menu-btn" id="menuBtn" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav">
@@ -90,9 +91,9 @@
       </div>
       <div class="card card-navy">
         <span class="lbl">Meia parcela até a contemplação</span>
-        <div class="big">US$ 487<small>/mês</small></div>
+        <div class="big">US$ 493<small>/mês</small></div>
         <div class="bar"><i></i></div>
-        <p>R$ 2.795 por mês, câmbio de 10/12/2026. Sem juros e sem taxa de adesão.</p>
+        <p>R$ 2.795 por mês, câmbio de 22/12/2026. Sem juros e sem taxa de adesão.</p>
       </div>
       <div class="stamp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg>Administradora autorizada pelo Banco Central</div>
     </div>
@@ -117,7 +118,7 @@
       <p>Financiar um imóvel no Brasil morando fora costuma esbarrar em juros altos, entrada alta e exigência de renda comprovada no Brasil. O consórcio resolve de outro jeito.</p>
     </div>
     <div class="why-grid">
-      <article class="why-card rv"><div class="n">01</div><h3>Sem juros de banco</h3><p>Você não paga juros. O custo é a taxa de administração, diluída nas parcelas e mostrada no contrato antes de você assinar.</p></article>
+      <article class="why-card rv"><div class="n">01</div><h3>Sem juros de banco</h3><p>Você não paga juros. Os custos são a taxa de administração e o fundo de reserva, diluídos nas parcelas e mostrados no contrato antes de você assinar.</p></article>
       <article class="why-card rv"><div class="n">02</div><h3>Começa com meia parcela</h3><p>Até ser contemplado, você paga metade da parcela. Fica mais leve no orçamento enquanto você se organiza.</p></article>
       <article class="why-card rv"><div class="n">03</div><h3>Compra à vista, no Brasil</h3><p>Contemplado, você recebe a carta de crédito e negocia o imóvel como quem paga à vista, com poder de barganha de verdade.</p></article>
     </div>
@@ -138,15 +139,16 @@
         <input type="range" id="range" min="0" max="6" step="1" value="6" aria-label="Valor da carta de crédito">
         <div class="ticksr"><span>R$ 100 mil</span><span>R$ 1 milhão</span></div>
         <div class="pills" id="pills" role="group" aria-label="Escolha rápida"></div>
-        <p class="sim-note">Câmbio de referência: US$ 1 = R$ 5,738 (10/12/2026). O valor em dólar muda com o câmbio do dia em que você paga.</p>
+        <p class="sim-note">Câmbio de referência: US$ 1 = R$ 5,671 (22/12/2026). O valor em dólar muda com o câmbio do dia em que você paga.</p>
       </div>
       <div class="sim-out">
         <span class="lbl">Meia parcela até a contemplação</span>
-        <div class="usd" id="usd">US$ 487<small>/mês</small></div>
+        <div class="usd" id="usd">US$ 493<small>/mês</small></div>
         <div class="brl" id="brl">R$ 2.795,00 por mês</div>
         <ul class="facts">
           <li><span>Prazo</span><b>até 220 meses</b></li>
           <li><span>Juros</span><b>não tem</b></li>
+          <li><span>Custos</span><b>taxa de administração e fundo de reserva</b></li>
           <li><span>Taxa de adesão</span><b>não tem</b></li>
           <li><span>Depois da contemplação</span><b>parcela recalculada sobre o saldo</b></li>
         </ul>
@@ -186,6 +188,7 @@
       <span class="eyebrow">O que dá para fazer</span>
       <h2 style="margin-top:18px">Uma carta, <em>vários caminhos</em> de volta para casa.</h2>
       <p class="lead" style="margin-top:22px">A carta de crédito de imóvel serve para mais do que comprar uma casa pronta. Na simulação a gente confirma o que as regras do seu grupo permitem.</p>
+      <img class="photo" src="img/familia-piscina.jpg" alt="Família sorrindo junta ao ar livre (imagem ilustrativa)" width="1600" height="1100" loading="lazy">
     </div>
     <div class="use-list">
       <div class="use rv"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7v9H3z"/><path d="M9 20v-6h6v6"/></svg></span><h3>Casa ou apartamento</h3><p>Novo ou usado, para morar na volta, para a família ou para alugar.</p></div>
@@ -208,7 +211,7 @@
         <thead><tr><th></th><th>Consórcio</th><th>Financiamento</th></tr></thead>
         <tbody>
           <tr><td>Juros</td><td><span class="yes">Não tem</span></td><td><span class="no">Tem, e somam muito em 20 anos</span></td></tr>
-          <tr><td>Custo</td><td>Taxa de administração, informada no contrato</td><td>Juros, seguros e tarifas do banco</td></tr>
+          <tr><td>Custo</td><td>Taxa de administração e fundo de reserva, informados no contrato</td><td>Juros, seguros e tarifas do banco</td></tr>
           <tr><td>Entrada</td><td><span class="yes">Não exige</span></td><td><span class="no">Geralmente exige</span></td></tr>
           <tr><td>Morando fora do Brasil</td><td><span class="yes">Feito a distância</span></td><td><span class="no">Costuma exigir renda e vínculo no Brasil</span></td></tr>
           <tr><td>Quando você recebe</td><td>Na contemplação, sem data garantida</td><td>Logo após a aprovação</td></tr>
@@ -223,6 +226,7 @@
 <section class="about">
   <div class="wrap about-grid">
     <div class="rv">
+      <img class="photo" src="img/aqui-e-la.jpg" alt="Vista do Pão de Açúcar e da Baía de Botafogo, no Rio de Janeiro" width="1600" height="1000" loading="lazy" style="margin:0 0 36px">
       <span class="eyebrow">Quem somos</span>
       <p class="quote">“Assim como você, a gente não veio pra cá pro resto da vida. <em>A nossa raiz está no Brasil.</em>”</p>
       <p class="lead" style="margin-top:22px">A Multi+ USA é a Multi+ nos Estados Unidos: atendimento daqui, em Connecticut, para brasileiros que querem conquistar o imóvel no Brasil sem depender de banco.</p>
@@ -274,6 +278,17 @@
   </div>
 </section>
 
+<!-- BLOG -->
+<section class="blog-teaser" id="blog">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div><span class="eyebrow">Blog</span><h2>Para decidir <em>com calma.</em></h2></div>
+      <p>Guias diretos, em português, para quem mora nos EUA e quer entender o consórcio antes de entrar. <a href="blog/">Ver todos os artigos</a></p>
+    </div>
+    <div class="posts" id="posts"><a class="post rv" href="blog/consorcio-de-imovel-morando-nos-eua/"><img src="img/cover-morando-nos-eua.jpg" alt="Cristo Redentor sobre o Rio de Janeiro" width="1200" height="630" loading="lazy"><div><small>22 de dezembro de 2026 · 7 min de leitura</small><h3>Consórcio de imóvel morando nos EUA: como funciona, passo a passo</h3><p>Dá para fazer consórcio de imóvel no Brasil morando nos Estados Unidos? Veja o que é preciso, como pagar daqui e os cuidados antes de assinar.</p><span class="more">Ler artigo →</span></div></a><a class="post rv" href="blog/consorcio-ou-financiamento/"><img src="img/cover-consorcio-ou-financiamento.jpg" alt="Miniatura de casa com chaves sobre a mesa" width="1200" height="630" loading="lazy"><div><small>22 de dezembro de 2026 · 6 min de leitura</small><h3>Consórcio ou financiamento: o que vale mais para quem ganha em dólar</h3><p>Comparação honesta entre consórcio e financiamento imobiliário no Brasil para quem mora nos EUA, com uma conta de exemplo.</p><span class="more">Ler artigo →</span></div></a><a class="post rv" href="blog/lance-no-consorcio/"><img src="img/cover-lance.jpg" alt="Chave na fechadura de uma porta" width="1200" height="630" loading="lazy"><div><small>22 de dezembro de 2026 · 5 min de leitura</small><h3>Lance no consórcio: o que é, os tipos e como usar a seu favor</h3><p>Lance livre, fixo, embutido e misto: entenda como cada um funciona e como o lance pode antecipar a sua contemplação.</p><span class="more">Ler artigo →</span></div></a></div>
+  </div>
+</section>
+
 <!-- FAQ -->
 <section class="faq" id="duvidas">
   <div class="wrap faq-grid">
@@ -284,7 +299,7 @@
     </div>
     <div class="rv">
       <details><summary>Posso fazer consórcio morando nos Estados Unidos?<i></i></summary><p>Sim. A proposta, a assinatura e o acompanhamento são feitos a distância. Na simulação a gente confirma com a administradora quais documentos são pedidos no seu caso.</p></details>
-      <details><summary>Consórcio tem juros?<i></i></summary><p>Não. O custo do consórcio é a taxa de administração, diluída nas parcelas e informada no contrato antes de você assinar.</p></details>
+      <details><summary>Consórcio tem juros?<i></i></summary><p>Não. Os custos do consórcio são a taxa de administração e o fundo de reserva, diluídos nas parcelas e informados no contrato antes de você assinar. A parcela e o crédito também são reajustados periodicamente por um índice previsto no contrato.</p></details>
       <details><summary>O que é a meia parcela?<i></i></summary><p>Até ser contemplado, você paga metade da parcela. Depois da contemplação, a parcela é recalculada sobre o saldo que falta pagar. A gente mostra esse valor na simulação.</p></details>
       <details><summary>Quando eu recebo a carta de crédito?<i></i></summary><p>Na contemplação, que acontece todo mês por sorteio ou por lance. Ninguém pode garantir a data. Oferecer um lance pode antecipar a sua contemplação.</p></details>
       <details><summary>O que é lance?<i></i></summary><p>É um valor que você oferece para tentar ser contemplado antes. Quem oferece o maior lance no mês, dentro das regras do grupo, é contemplado. As regras de lance são explicadas antes de você assinar.</p></details>
@@ -314,12 +329,12 @@
         <img src="assets/logo-white-web.png" alt="Multi+ USA" width="217" height="40" loading="lazy">
         <p style="margin:0;max-width:320px">Consórcio de imóveis no Brasil para brasileiros que moram nos Estados Unidos.</p>
       </div>
-      <div><h4>Consórcio</h4><ul><li><a href="#por-que">Por que consórcio</a></li><li><a href="#simulador">Simulador</a></li><li><a href="#como-funciona">Como funciona</a></li><li><a href="#duvidas">Dúvidas</a></li></ul></div>
+      <div><h4>Consórcio</h4><ul><li><a href="#por-que">Por que consórcio</a></li><li><a href="#simulador">Simulador</a></li><li><a href="#como-funciona">Como funciona</a></li><li><a href="#duvidas">Dúvidas</a></li><li><a href="blog/">Blog</a></li></ul></div>
       <div><h4>Contato</h4><ul><li><a href="https://wa.me/14752069136" data-wa="Olá! Vim pelo site da Multi+ USA.">WhatsApp (475) 206-9136</a></li><li><a href="https://www.instagram.com/multimaisusa/" rel="noopener">Instagram @multimaisusa</a></li><li>Brookfield, CT</li></ul></div>
       <div><h4>Legal</h4><ul><li><a href="privacidade/">Política de Privacidade</a></li></ul></div>
     </div>
     <div class="legal">
-      <p style="margin:0">Consórcio de imóveis. A contemplação acontece por sorteio ou lance, sem data garantida. Meia parcela até a contemplação; depois dela, a parcela é recalculada sobre o saldo devedor. O custo do consórcio é a taxa de administração, informada no contrato. Valores, prazos e condições dependem da tabela vigente da administradora e da disponibilidade de cotas. Conversão para dólar aproximada, pelo câmbio de 10/12/2026 (US$ 1 = R$ 5,738), sujeita à variação cambial.</p>
+      <p style="margin:0">Consórcio de imóveis. A contemplação acontece por sorteio ou lance, sem data garantida. Meia parcela até a contemplação; depois dela, a parcela é recalculada sobre o saldo devedor. Os custos do consórcio são a taxa de administração e o fundo de reserva, informados no contrato; parcela e crédito são reajustados periodicamente por índice previsto no contrato. Valores, prazos e condições dependem da tabela vigente da administradora e da disponibilidade de cotas. Conversão para dólar aproximada, pelo câmbio de 22/12/2026 (US$ 1 = R$ 5,671), sujeita à variação cambial.</p>
       <p style="margin:0">© <span id="yr">2026</span> Multi+ USA. Multi+ é marca da Multi+ Seguros e Soluções Financeiras, usada com autorização.</p>
     </div>
   </div>
@@ -330,7 +345,7 @@
 
 <script>
 (function(){
-  var WA="14752069136", FX=5.738;
+  var WA="14752069136", FX=5.671;
   // Optional: paste a GoHighLevel inbound webhook URL here to also save each lead in the CRM.
   var LEAD_WEBHOOK="";
   var T=[[100000,341.50],[200000,615.00],[300000,922.50],[400000,1230.00],[500000,1397.50],[800000,2236.00],[1000000,2795.00]];
