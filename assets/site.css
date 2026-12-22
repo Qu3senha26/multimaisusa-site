@@ -380,3 +380,6 @@ footer{background:var(--navy-950);color:#9fb0d2;padding:80px 0 40px;font-size:14
 @media (min-width:861px){.lang-top{display:none}}
 @media (max-width:860px){.nav .lang{align-self:flex-start;margin:14px 0 0}.nav .lang a{padding:6px 12px!important;border:0!important;font-size:12.5px!important}}
 .nav a.btn-gold,.hdr a.btn-gold{color:#1a1300}
+.nav a{white-space:nowrap}
+@media (min-width:861px) and (max-width:1320px){.nav{gap:22px}.nav a[href$="#por-que"]{display:none}}
+@media (min-width:861px) and (max-width:1060px){.nav{gap:16px}.nav a:not(.btn){font-size:14px}.nav .btn{padding:0 18px}}
