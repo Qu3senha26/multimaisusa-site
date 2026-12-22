@@ -2,240 +2,402 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Multimais USA · Consórcio para brasileiros nos EUA</title>
-<meta name="claude:search" content="Landing page em português para brasileiros que moram nos Estados Unidos e querem comprar um imóvel no Brasil com consórcio. Tem uma ilustração de casa com raízes, passos de como funciona, um formulário de simulação que abre o WhatsApp e perguntas frequentes. Azul-marinho, branco e dourado.">
-<meta name="description" content="Consórcio de imóveis no Brasil para brasileiros que moram nos EUA. Sem juros, sem taxa de adesão, planos de até 220 meses. Simule grátis pelo WhatsApp em português.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Multi+ USA · Consórcio de imóveis no Brasil para brasileiros nos EUA</title>
+<meta name="claude:search" content="Site em português de consórcio de imóveis no Brasil para brasileiros que moram nos EUA. Tem um simulador que mostra a meia parcela em reais e em dólar, passos de como funciona, comparação com financiamento, perguntas frequentes e um formulário curto que abre o WhatsApp. Azul-marinho e dourado, títulos em serifa.">
+<meta name="description" content="Compre seu imóvel no Brasil morando nos EUA, com consórcio sem juros e sem taxa de adesão. Cartas de R$ 100 mil a R$ 1 milhão, até 220 meses. Simule em dólar e fale em português.">
 <link rel="canonical" href="https://multimaisusa.com/">
-<meta name="theme-color" content="#06265f">
+<meta name="theme-color" content="#041b47">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:site_name" content="Multi+ USA">
 <meta property="og:url" content="https://multimaisusa.com/">
-<meta property="og:title" content="Multimais USA · Seu imóvel no Brasil, planejado daqui">
-<meta property="og:description" content="Consórcio de imóveis para brasileiros nos EUA. Sem juros, sem taxa de adesão. Simule grátis no WhatsApp.">
+<meta property="og:title" content="Multi+ USA · Seu imóvel no Brasil, planejado daqui">
+<meta property="og:description" content="Consórcio de imóveis para brasileiros nos EUA. Sem juros, sem taxa de adesão. Simule em dólar e fale com a gente em português.">
 <meta property="og:image" content="https://multimaisusa.com/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"FinancialService","name":"Multimais USA","url":"https://multimaisusa.com/","image":"https://multimaisusa.com/og.jpg","telephone":"+1-475-206-9136","areaServed":"US","availableLanguage":"pt-BR","address":{"@type":"PostalAddress","addressLocality":"Brookfield","addressRegion":"CT","addressCountry":"US"},"description":"Atendimento nos EUA para consórcio de imóveis no Brasil."}</script>
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<style>
-:root{color-scheme:light dark;--bg:light-dark(#f7f8fb,#0c1630);--ink:light-dark(#121a2e,#eef1f8);--soft:light-dark(#4a5470,#b6bfd6);--g:#06265f;--g2:light-dark(#e6ecf6,#16264a);--y:#efb92f;--card:light-dark(#fff,#132245);--line:light-dark(#dde3ee,#263a66)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:Archivo,Inter,sans-serif;line-height:1.08;margin:0 0 .4em}
-h1{font-size:clamp(32px,5.4vw,52px);font-weight:800}
-h2{font-size:clamp(26px,3.6vw,38px);font-weight:800}
-h3{font-size:19px}
-a{color:inherit}
-.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
-header{background:linear-gradient(160deg,#0d3a8a,#06265f 55%,#021638);color:#f7f3e8}
-nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 0}
-.logo{font:800 22px Archivo,sans-serif;display:flex;align-items:center;gap:10px}
-.logo img{height:44px;width:auto;display:block}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;border:0;background:var(--y);color:#121a2e;font:700 16px Inter,sans-serif;text-decoration:none;cursor:pointer}
-.btn:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--y);outline-offset:2px}
-.btn.ghost{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.5)}
-.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:32px;align-items:center;padding:36px 0 56px}
-.hero p.lead{font-size:19px;color:#dde6f6;max-width:34em}
-.hero .row{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
-.facts{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:26px;padding:0;list-style:none;color:#dde6f6;font-weight:600}
-.facts li::before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--y);margin-right:8px}
-.art svg{width:100%;height:auto;display:block}
-section{padding:64px 0}
-.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:26px}
-.step{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px}
-.step b{display:block;font:800 44px Archivo,sans-serif;color:var(--g)}
-:root[data-theme=dark] .step b{color:var(--y)}
-@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .step b{color:var(--y)}}
-.sim{background:var(--g2)}
-.simgrid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:36px;align-items:start}
-form{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px;display:grid;gap:16px}
-label{font-weight:600;font-size:15px;display:grid;gap:6px}
-input,select{font:16px Inter,sans-serif;min-height:48px;padding:10px 12px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);width:100%}
-.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
-.chips{display:flex;flex-wrap:wrap;gap:8px}
-.chips input{position:absolute;opacity:0;width:1px;height:1px}
-.chips span{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--bg);cursor:pointer;font-weight:600}
-.chips input:checked+span{background:var(--g);color:#fff;border-color:var(--g)}
-.chips input:focus-visible+span{outline:3px solid var(--y)}
-.note{font-size:13px;color:var(--soft)}
-#ok{display:none;background:var(--g);color:#fff;border-radius:14px;padding:16px}
-.trust{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:22px}
-.trust div{border-top:4px solid var(--g);padding-top:14px}
-details{border-bottom:1px solid var(--line);padding:16px 0}
-summary{font-weight:700;font-size:17px;cursor:pointer;min-height:44px;display:flex;align-items:center}
-.prices{background:var(--g);color:#fff}
-.prices p{color:#dde6f6;max-width:46em}
-.ptab{width:100%;border-collapse:collapse;margin-top:22px;background:var(--card);color:var(--ink);border-radius:18px;overflow:hidden}
-.ptab th,.ptab td{padding:14px 16px;text-align:left;border-bottom:1px solid var(--line);font-size:17px}
-.ptab th{font:700 14px Inter,sans-serif;background:var(--g2)}
-.ptab td:last-child,.ptab th:last-child{background:#efb92f;color:#121a2e;font-weight:800}
-.ptab td:first-child{font-weight:700}
-.prices .note{color:#c9d6ee;margin-top:14px}
-footer{background:var(--g);color:#dde6f6;padding:36px 0;font-size:14px}
-footer p{max-width:70em}
-@media(max-width:860px){.hero,.simgrid{grid-template-columns:minmax(0,1fr)}.steps,.trust{grid-template-columns:minmax(0,1fr)}.art{max-width:460px}}
-@media(max-width:480px){.two{grid-template-columns:minmax(0,1fr)}nav .btn.ghost{display:none}}
-</style>
+<link rel="preload" href="assets/fonts/fraunces-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/manrope-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"FinancialService","@id":"https://multimaisusa.com/#org","name":"Multi+ USA","alternateName":"Multimais USA","url":"https://multimaisusa.com/","logo":"https://multimaisusa.com/assets/logo-color-web.png","image":"https://multimaisusa.com/og.jpg","telephone":"+1-475-206-9136","areaServed":{"@type":"Country","name":"United States"},"availableLanguage":["pt-BR","en"],"address":{"@type":"PostalAddress","addressLocality":"Brookfield","addressRegion":"CT","addressCountry":"US"},"sameAs":["https://www.instagram.com/multimaisusa/"],"description":"Atendimento nos EUA, em português, para consórcio de imóveis no Brasil."},
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Posso fazer consórcio morando nos Estados Unidos?","acceptedAnswer":{"@type":"Answer","text":"Sim. A proposta, a assinatura e o acompanhamento são feitos a distância. Na simulação a gente confirma com a administradora os documentos pedidos para o seu caso."}},
+{"@type":"Question","name":"Consórcio tem juros?","acceptedAnswer":{"@type":"Answer","text":"Não. Os custos do consórcio são a taxa de administração e o fundo de reserva, diluídos nas parcelas e informados no contrato antes de você assinar."}},
+{"@type":"Question","name":"Quando eu recebo a carta de crédito?","acceptedAnswer":{"@type":"Answer","text":"Na contemplação, que acontece todo mês por sorteio ou por lance. Ninguém pode garantir a data. Dar um lance pode antecipar."}},
+{"@type":"Question","name":"O que é a meia parcela?","acceptedAnswer":{"@type":"Answer","text":"Até ser contemplado, você paga metade da parcela. Depois da contemplação, a parcela é recalculada sobre o saldo que falta pagar."}}
+]}
+]}
+</script>
 </head>
 <body>
-<header>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+<div class="topbar">
   <div class="wrap">
-    <nav>
-      <div class="logo"><img src="logo.png" alt="Multi+ USA" height="44"></div>
-      <a class="btn ghost" href="#simulacao">Simulação grátis</a>
+    <span class="hide-m">Consórcio de imóveis no Brasil · <b>atendimento em português</b>, daqui dos EUA</span>
+    <a href="https://wa.me/14752069136" data-wa="Olá! Vim pelo site da Multi+ USA.">WhatsApp (475) 206-9136</a>
+  </div>
+</div>
+
+<header class="hdr" id="hdr">
+  <div class="wrap">
+    <a class="brand" href="#topo" aria-label="Multi+ USA, início"><img src="assets/logo-white-web.png" alt="Multi+ USA" width="228" height="42"></a>
+    <nav class="nav" id="nav" aria-label="Principal">
+      <a href="#por-que">Por que consórcio</a>
+      <a href="#simulador">Simulador</a>
+      <a href="#como-funciona">Como funciona</a>
+      <a href="#duvidas">Dúvidas</a>
+      <a href="blog/">Blog</a>
+      <a class="btn btn-gold" href="#simulacao">Quero minha simulação</a>
     </nav>
-    <div class="hero">
-      <div>
-        <h1>Você mora aqui. Sua raiz está no Brasil.</h1>
-        <p class="lead">Compre seu imóvel no Brasil pagando daqui dos EUA, com consórcio: sem juros de banco, parcelas mensais em até 220 meses e carta de crédito de até R$ 1 milhão. Um imóvel de R$ 1 milhão começa com meia parcela de cerca de US$ 487 por mês.</p>
-        <div class="row">
-          <a class="btn" href="#simulacao">Quero minha simulação</a>
-        </div>
-        <ul class="facts">
-          <li>Sem juros de banco</li>
-          <li>Sem taxa de adesão</li>
-          <li>Até 220 meses</li>
-          <li>Regulado pelo Banco Central</li>
-        </ul>
-      </div>
-      <div class="art" aria-hidden="true">
-        <svg viewBox="0 0 480 400">
-          <rect x="0" y="0" width="480" height="230" fill="#163a78"/>
-          <circle cx="388" cy="70" r="34" fill="#efb92f"/>
-          <path d="M40 230c30-40 60-40 90 0z" fill="#2c7a50"/>
-          <path d="M70 230V160M70 165c-20-10-30-30-20-45M70 160c18-12 34-30 28-50M70 170c-26 0-40-12-48-24" stroke="#3f8f5f" stroke-width="7" fill="none" stroke-linecap="round"/>
-          <path d="M150 230V140l90-64 90 64v90z" fill="#fbf7ee"/>
-          <path d="M138 146l102-78 102 78" stroke="#efb92f" stroke-width="12" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
-          <rect x="218" y="168" width="44" height="62" rx="4" fill="#06265f"/>
-          <rect x="170" y="160" width="34" height="30" rx="3" fill="#cfdcf3"/>
-          <rect x="276" y="160" width="34" height="30" rx="3" fill="#cfdcf3"/>
-          <rect x="0" y="228" width="480" height="172" fill="#6b4a2b"/>
-          <g stroke="#e8c98f" stroke-width="5" fill="none" stroke-linecap="round">
-            <path d="M240 232v60c0 30-30 40-60 56M240 270c20 20 60 24 90 52M240 300c-6 30 4 60 0 90M200 232c-10 40-60 50-100 70M280 232c10 34 70 40 110 46M240 330c30 10 40 40 70 56M182 290c-30 20-40 50-80 70"/>
-          </g>
-          <g fill="#efb92f"><circle cx="100" cy="302" r="5"/><circle cx="390" cy="278" r="5"/><circle cx="102" cy="360" r="5"/><circle cx="310" cy="386" r="5"/></g>
-        </svg>
-      </div>
-    </div>
+    <button class="menu-btn" id="menuBtn" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h10"/></svg>
+    </button>
   </div>
 </header>
 
-<section>
-  <div class="wrap">
-    <h2>Como funciona, em 3 passos</h2>
-    <p class="note">Você faz tudo daqui, por WhatsApp e assinatura digital.</p>
-    <div class="steps">
-      <div class="step"><b>1</b><h3>Escolha sua carta</h3><p>Você define o valor do crédito, até R$ 1 milhão, e a parcela que cabe no seu bolso.</p></div>
-      <div class="step"><b>2</b><h3>Pague daqui dos EUA</h3><p>Parcelas mensais sem juros de banco, em até 220 meses. Só existe a taxa de administração, mostrada antes de você assinar.</p></div>
-      <div class="step"><b>3</b><h3>Compre seu imóvel</h3><p>Quando for contemplado, ou se der um lance para antecipar, você usa o crédito para comprar o imóvel que escolher no Brasil.</p></div>
-    </div>
-  </div>
-</section>
-
-<section class="prices" id="valores">
-  <div class="wrap">
-    <h2>Quanto custa por mês</h2>
-    <p>Tabela de consórcio de imóveis, planos de até 220 meses, sem juros e sem taxa de adesão. Até a contemplação você paga meia parcela.</p>
-    <div class="scroll"><table class="ptab">
-      <thead><tr><th>Crédito</th><th>Meia parcela (R$)</th><th>Meia parcela (US$)</th></tr></thead>
-      <tbody><tr><td>R$ 100.000</td><td>R$ 341,50</td><td>US$ 59,52</td></tr><tr><td>R$ 200.000</td><td>R$ 615,00</td><td>US$ 107,18</td></tr><tr><td>R$ 300.000</td><td>R$ 922,50</td><td>US$ 160,77</td></tr><tr><td>R$ 400.000</td><td>R$ 1.230,00</td><td>US$ 214,36</td></tr><tr><td>R$ 500.000</td><td>R$ 1.397,50</td><td>US$ 243,55</td></tr><tr><td>R$ 800.000</td><td>R$ 2.236,00</td><td>US$ 389,68</td></tr><tr><td>R$ 1.000.000</td><td>R$ 2.795,00</td><td>US$ 487,10</td></tr></tbody>
-    </table></div>
-    <p class="note">Meia parcela até a contemplação; depois dela, a parcela é recalculada sobre o saldo restante. Conversão aproximada pelo dólar comercial de 10/12/2026 (US$ 1 = R$ 5,738), sujeita à variação cambial. Valores, prazos e condições sujeitos à disponibilidade de cotas e à tabela vigente da administradora.</p>
-  </div>
-</section>
-
-<section class="sim" id="simulacao">
-  <div class="wrap simgrid">
+<main id="conteudo">
+<!-- HERO -->
+<section class="hero dark" id="topo">
+  <svg class="lines" viewBox="0 0 1440 700" preserveAspectRatio="none" aria-hidden="true"><path d="M-20 560C300 420 520 640 820 470S1240 200 1460 260" fill="none" stroke="url(#g1)" stroke-width="1.2" stroke-dasharray="4 8"/><path d="M-20 640C380 520 640 700 940 560S1300 360 1460 400" fill="none" stroke="url(#g1)" stroke-width="1"/><defs><linearGradient id="g1" x1="0" x2="1"><stop offset="0" stop-color="#efb92f" stop-opacity="0"/><stop offset=".5" stop-color="#efb92f"/><stop offset="1" stop-color="#efb92f" stop-opacity="0"/></linearGradient></defs></svg>
+  <div class="wrap hero-grid">
     <div>
-      <h2>Sua simulação, grátis, no WhatsApp</h2>
-      <p>Responda 5 perguntas rápidas. Você recebe no WhatsApp o valor da parcela, a taxa de administração e o prazo, tudo por escrito, sem compromisso.</p>
-      <div class="trust">
-        <div><h3>Regulado</h3><p>Administradora fiscalizada pelo Banco Central do Brasil.</p></div>
-        <div><h3>Por escrito</h3><p>Valores, taxas e regras no contrato, antes de você assinar.</p></div>
-        <div><h3>Sem promessa falsa</h3><p>Ninguém pode garantir a data da contemplação. Quem garante está mentindo.</p></div>
+      <span class="eyebrow">Consórcio para brasileiros nos EUA</span>
+      <h1>Seu imóvel no Brasil, <em>planejado daqui.</em></h1>
+      <p class="lead">Você construiu a vida aqui, mas a sua raiz está no Brasil. Com o consórcio de imóveis você conquista a casa, o apartamento ou o terreno de lá, sem juros e sem precisar estar no Brasil para isso.</p>
+      <div class="cta">
+        <a class="btn btn-gold" href="#simulador">Simular em dólar
+          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10h12M11 5l5 5-5 5"/></svg></a>
+        <a class="btn btn-line" href="https://wa.me/14752069136" data-wa="Olá! Vim pelo site da Multi+ USA e quero entender o consórcio de imóveis.">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.6 14.2c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.1-1.9-.1-.4-.1-1-.3-1.7-.6-3-1.3-4.9-4.3-5-4.5-.1-.2-1.2-1.6-1.2-3s.8-2.2 1-2.5c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .7.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.5.5c-.2.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.2.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.6.3.1.3.1.8-.2 1.6z"/></svg>
+          Falar no WhatsApp</a>
+      </div>
+      <ul class="ticks">
+        <li>Sem juros</li><li>Sem taxa de adesão</li><li>Até 220 meses</li><li>Tudo a distância</li>
+      </ul>
+    </div>
+    <div class="stage" aria-hidden="true">
+      <div class="card card-gold">
+        <div class="row1"><span class="lbl">Carta de crédito</span><img class="mark" src="assets/mark.png" alt="" width="96" height="46"></div>
+        <div class="chip"></div>
+        <div class="amt">R$ 1.000.000</div>
+        <div class="sub">Imóvel no Brasil · até 220 meses</div>
+      </div>
+      <div class="card card-navy">
+        <span class="lbl">Meia parcela até a contemplação</span>
+        <div class="big">US$ 493<small>/mês</small></div>
+        <div class="bar"><i></i></div>
+        <p>R$ 2.795 por mês, câmbio de 22/12/2026. Sem juros e sem taxa de adesão.</p>
+      </div>
+      <div class="stamp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg>Administradora autorizada pelo Banco Central</div>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST -->
+<div class="strip">
+  <ul class="wrap">
+    <li><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10l9-6 9 6M5 10v9h14v-9M9 19v-5h6v5"/></svg></span><span><b>Banco Central</b>Grupos de administradora autorizada e fiscalizada</span></li>
+    <li><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5M10 13h6M10 17h6"/></svg></span><span><b>Tudo por escrito</b>Taxa, prazo e regras no contrato, antes de assinar</span></li>
+    <li><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg></span><span><b>Sem sair dos EUA</b>Proposta, assinatura e acompanhamento a distância</span></li>
+    <li><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg></span><span><b>Em português</b>Gente daqui, que entende a sua situação</span></li>
+  </ul>
+</div>
+
+<!-- WHY -->
+<section class="why" id="por-que">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div><span class="eyebrow">Por que consórcio</span><h2>Feito para quem mora <em>aqui</em> e sonha com <em>lá.</em></h2></div>
+      <p>Financiar um imóvel no Brasil morando fora costuma esbarrar em juros altos, entrada alta e exigência de renda comprovada no Brasil. O consórcio resolve de outro jeito.</p>
+    </div>
+    <div class="why-grid">
+      <article class="why-card rv"><div class="n">01</div><h3>Sem juros de banco</h3><p>Você não paga juros. Os custos são a taxa de administração e o fundo de reserva, diluídos nas parcelas e mostrados no contrato antes de você assinar.</p></article>
+      <article class="why-card rv"><div class="n">02</div><h3>Começa com meia parcela</h3><p>Até ser contemplado, você paga metade da parcela. Fica mais leve no orçamento enquanto você se organiza.</p></article>
+      <article class="why-card rv"><div class="n">03</div><h3>Compra à vista, no Brasil</h3><p>Contemplado, você recebe a carta de crédito e negocia o imóvel como quem paga à vista, com poder de barganha de verdade.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- SIMULATOR -->
+<section class="sim dark" id="simulador">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div><span class="eyebrow">Simulador</span><h2>Quanto fica <em>por mês,</em> em dólar.</h2></div>
+      <p>Valores reais da tabela de consórcio de imóveis. Escolha a carta de crédito e veja a meia parcela em reais e em dólar.</p>
+    </div>
+    <div class="sim-box rv">
+      <div class="sim-in">
+        <label for="range">Valor da carta de crédito</label>
+        <div class="credit" id="credit" aria-live="polite"><small>R$</small>1.000.000</div>
+        <input type="range" id="range" min="0" max="6" step="1" value="6" aria-label="Valor da carta de crédito">
+        <div class="ticksr"><span>R$ 100 mil</span><span>R$ 1 milhão</span></div>
+        <div class="pills" id="pills" role="group" aria-label="Escolha rápida"></div>
+        <p class="sim-note">Câmbio de referência: US$ 1 = R$ 5,671 (22/12/2026). O valor em dólar muda com o câmbio do dia em que você paga.</p>
+      </div>
+      <div class="sim-out">
+        <span class="lbl">Meia parcela até a contemplação</span>
+        <div class="usd" id="usd">US$ 493<small>/mês</small></div>
+        <div class="brl" id="brl">R$ 2.795,00 por mês</div>
+        <ul class="facts">
+          <li><span>Prazo</span><b>até 220 meses</b></li>
+          <li><span>Juros</span><b>não tem</b></li>
+          <li><span>Custos</span><b>taxa de administração e fundo de reserva</b></li>
+          <li><span>Taxa de adesão</span><b>não tem</b></li>
+          <li><span>Depois da contemplação</span><b>parcela recalculada sobre o saldo</b></li>
+        </ul>
+        <a class="btn btn-navy" id="simWa" href="https://wa.me/14752069136">Receber esta simulação no WhatsApp</a>
       </div>
     </div>
-    <form id="f" novalidate>
+    <details class="tbl-toggle rv">
+      <summary>Ver a tabela completa</summary>
+      <table class="tbl">
+        <thead><tr><th>Carta de crédito</th><th>Meia parcela (R$)</th><th>Meia parcela (US$)</th></tr></thead>
+        <tbody id="tbody"></tbody>
+      </table>
+    </details>
+  </div>
+</section>
+
+<!-- HOW -->
+<section id="como-funciona">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div><span class="eyebrow">Como funciona</span><h2>Do plano à chave, <em>em quatro passos.</em></h2></div>
+      <p>Sem fila de banco, sem viagem ao Brasil para assinar. A gente acompanha cada etapa com você, em português.</p>
+    </div>
+    <div class="steps">
+      <div class="step rv"><div class="num">1</div><h3>Escolha a carta</h3><p>Você define o valor do crédito, de R$ 100 mil a R$ 1 milhão, e a parcela que cabe no seu mês.</p></div>
+      <div class="step rv"><div class="num">2</div><h3>Entre no grupo</h3><p>Você assina a distância e começa a pagar as parcelas mensais junto com outras pessoas que têm o mesmo objetivo.</p></div>
+      <div class="step rv"><div class="num">3</div><h3>Seja contemplado</h3><p>Todo mês tem contemplação por sorteio e por lance. A data não é garantida, mas um lance pode antecipar a sua vez.</p></div>
+      <div class="step rv"><div class="num">4</div><h3>Compre no Brasil</h3><p>Com a carta liberada, você compra o imóvel à vista, dentro das regras do grupo, e segue pagando as parcelas.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- USES -->
+<section class="uses">
+  <div class="wrap uses-grid">
+    <div class="rv">
+      <span class="eyebrow">O que dá para fazer</span>
+      <h2 style="margin-top:18px">Uma carta, <em>vários caminhos</em> de volta para casa.</h2>
+      <p class="lead" style="margin-top:22px">A carta de crédito de imóvel serve para mais do que comprar uma casa pronta. Na simulação a gente confirma o que as regras do seu grupo permitem.</p>
+      <img class="photo" src="img/familia-piscina.jpg" alt="Família sorrindo junta ao ar livre (imagem ilustrativa)" width="1600" height="1100" loading="lazy">
+    </div>
+    <div class="use-list">
+      <div class="use rv"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7v9H3z"/><path d="M9 20v-6h6v6"/></svg></span><h3>Casa ou apartamento</h3><p>Novo ou usado, para morar na volta, para a família ou para alugar.</p></div>
+      <div class="use rv"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20h18M5 20V9l4-3 4 3v11M13 20v-7h6v7"/></svg></span><h3>Terreno</h3><p>Garanta o lote agora e construa com calma, no seu tempo.</p></div>
+      <div class="use rv"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 6l4 4-9 9H5v-4z"/><path d="M12 8l4 4"/></svg></span><h3>Construção ou reforma</h3><p>Levante a casa no terreno da família ou deixe o imóvel do jeito que você quer.</p></div>
+      <div class="use rv"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18M7 15h4"/></svg></span><h3>Quitar financiamento</h3><p>Troque os juros de um financiamento imobiliário por uma carta sem juros.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- COMPARE -->
+<section style="padding-top:0;background:#fff">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div><span class="eyebrow">Consórcio ou financiamento</span><h2>A comparação <em>honesta.</em></h2></div>
+      <p>Cada um tem seu lugar. Se você precisa do imóvel amanhã, o financiamento entrega mais rápido. Se você pode planejar, o consórcio custa bem menos.</p>
+    </div>
+    <div class="rv" style="overflow-x:auto">
+      <table class="cmp">
+        <thead><tr><th></th><th>Consórcio</th><th>Financiamento</th></tr></thead>
+        <tbody>
+          <tr><td>Juros</td><td><span class="yes">Não tem</span></td><td><span class="no">Tem, e somam muito em 20 anos</span></td></tr>
+          <tr><td>Custo</td><td>Taxa de administração e fundo de reserva, informados no contrato</td><td>Juros, seguros e tarifas do banco</td></tr>
+          <tr><td>Entrada</td><td><span class="yes">Não exige</span></td><td><span class="no">Geralmente exige</span></td></tr>
+          <tr><td>Morando fora do Brasil</td><td><span class="yes">Feito a distância</span></td><td><span class="no">Costuma exigir renda e vínculo no Brasil</span></td></tr>
+          <tr><td>Quando você recebe</td><td>Na contemplação, sem data garantida</td><td>Logo após a aprovação</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="cmp-note">Comparação geral, para orientar. As condições de cada financiamento dependem do banco e do seu perfil.</p>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about">
+  <div class="wrap about-grid">
+    <div class="rv">
+      <img class="photo" src="img/aqui-e-la.jpg" alt="Vista do Pão de Açúcar e da Baía de Botafogo, no Rio de Janeiro" width="1600" height="1000" loading="lazy" style="margin:0 0 36px">
+      <span class="eyebrow">Quem somos</span>
+      <p class="quote">“Assim como você, a gente não veio pra cá pro resto da vida. <em>A nossa raiz está no Brasil.</em>”</p>
+      <p class="lead" style="margin-top:22px">A Multi+ USA é a Multi+ nos Estados Unidos: atendimento daqui, em Connecticut, para brasileiros que querem conquistar o imóvel no Brasil sem depender de banco.</p>
+    </div>
+    <ul>
+      <li class="rv"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span><div><b>Daqui dos EUA</b><span>Atendimento a partir de Brookfield, CT, no seu fuso horário e no seu idioma.</span></div></li>
+      <li class="rv"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><div><b>Sem pressa e sem pressão</b><span>A gente explica, compara e manda tudo por escrito. Você decide quando estiver seguro.</span></div></li>
+      <li class="rv"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6z"/></svg></span><div><b>Sem promessa falsa</b><span>Ninguém pode garantir a data da contemplação. Se alguém garantir, desconfie.</span></div></li>
+    </ul>
+  </div>
+</section>
+
+<!-- LEAD FORM -->
+<section class="lead-sec dark" id="simulacao">
+  <div class="wrap lead-grid">
+    <div class="rv">
+      <span class="eyebrow">Simulação gratuita</span>
+      <h2 style="margin-top:18px;color:#fff">Receba a sua simulação <em class="gold">personalizada.</em></h2>
+      <p class="lead" style="margin-top:22px">Conte o básico e a gente responde no WhatsApp com a parcela, a taxa de administração e o prazo, tudo por escrito e sem compromisso.</p>
+      <ul class="lead-points">
+        <li><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l4 4 10-10"/></svg></span><span><b>Leva 30 segundos.</b> Só quatro informações.</span></li>
+        <li><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l4 4 10-10"/></svg></span><span><b>Resposta em português,</b> por quem entende a vida aqui.</span></li>
+        <li><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l4 4 10-10"/></svg></span><span><b>Sem spam.</b> Seus dados servem só para responder você.</span></li>
+      </ul>
+    </div>
+    <form class="form rv" id="leadForm" novalidate>
+      <h3>Quero minha simulação</h3>
+      <p class="sub">Grátis e sem compromisso.</p>
+      <label class="field"><span>Seu nome</span><input name="nome" autocomplete="name" required placeholder="Nome e sobrenome"></label>
+      <label class="field"><span>WhatsApp</span><input name="whatsapp" type="tel" autocomplete="tel" required placeholder="(000) 000-0000" inputmode="tel"></label>
       <div class="two">
-        <label>Seu nome<input id="nome" name="nome" autocomplete="name" required></label>
-        <label>Estado onde mora<select id="estado" name="estado">
-          <option value="">Escolha</option><option>Connecticut</option><option>Massachusetts</option><option>New York</option><option>New Jersey</option><option>Florida</option><option>Outro estado</option>
-        </select></label>
+        <label class="field"><span>Estado onde mora</span>
+          <select name="estado" required>
+            <option value="">Escolha</option>
+            <option>Connecticut</option><option>Massachusetts</option><option>New York</option><option>New Jersey</option><option>Florida</option><option>Georgia</option><option>Texas</option><option>California</option><option>Outro estado</option>
+          </select></label>
+        <label class="field"><span>Carta de crédito</span>
+          <select name="credito" id="fCredito" required>
+            <option value="">Escolha</option>
+            <option>R$ 100 mil</option><option>R$ 200 mil</option><option>R$ 300 mil</option><option>R$ 400 mil</option><option>R$ 500 mil</option><option>R$ 800 mil</option><option>R$ 1 milhão</option><option>Ainda não sei</option>
+          </select></label>
       </div>
-      <fieldset style="border:0;padding:0;margin:0;display:grid;gap:8px">
-        <legend style="font-weight:600;font-size:15px;margin-bottom:6px">Valor da carta de crédito</legend>
-        <div class="chips">
-          <label><input type="radio" name="valor" id="v1" value="até R$ 300 mil"><span>Até R$ 300 mil</span></label>
-          <label><input type="radio" name="valor" id="v2" value="R$ 300 a 600 mil"><span>R$ 300 a 600 mil</span></label>
-          <label><input type="radio" name="valor" id="v3" value="R$ 600 mil a 1 milhão"><span>R$ 600 mil a 1 milhão</span></label>
-        </div>
-      </fieldset>
-      <fieldset style="border:0;padding:0;margin:0;display:grid;gap:8px">
-        <legend style="font-weight:600;font-size:15px;margin-bottom:6px">Quando quer comprar?</legend>
-        <div class="chips">
-          <label><input type="radio" name="quando" id="q1" value="o quanto antes"><span>O quanto antes</span></label>
-          <label><input type="radio" name="quando" id="q2" value="em 1 a 3 anos"><span>Em 1 a 3 anos</span></label>
-          <label><input type="radio" name="quando" id="q3" value="estou planejando com calma"><span>Planejando com calma</span></label>
-        </div>
-      </fieldset>
-      <label>Você tem CPF ativo?<select id="cpf" name="cpf">
-        <option value="">Escolha</option><option>Sim</option><option>Não</option><option>Não sei</option>
-      </select></label>
-      <button class="btn" type="submit">Receber minha simulação no WhatsApp</button>
-      <p id="ok" role="status"></p>
-      <p class="note">Ao enviar, você abre uma conversa no WhatsApp (+1 475-206-9136) com a nossa equipe. Não pedimos dados bancários nem pagamento por WhatsApp.</p>
+      <label class="consent"><input type="checkbox" name="ok" required><span>Autorizo a Multi+ USA a usar estes dados para responder ao meu pedido, conforme a <a href="privacidade/">Política de Privacidade</a>.</span></label>
+      <input class="hp" name="site" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn btn-gold" type="submit">Receber minha simulação
+        <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10h12M11 5l5 5-5 5"/></svg></button>
+      <p class="fine">Ao enviar, o WhatsApp abre com o seu pedido pronto para mandar.</p>
     </form>
   </div>
 </section>
 
-<section>
+<!-- BLOG -->
+<section class="blog-teaser" id="blog">
   <div class="wrap">
-    <h2>Perguntas frequentes</h2>
-    <details><summary>Morando nos EUA, eu posso fazer consórcio no Brasil?</summary><p>Na maioria dos casos, sim. A administradora analisa seus documentos, normalmente CPF e comprovantes. Na simulação a gente confirma o que é exigido no seu caso.</p></details>
-    <details><summary>Tem juros?</summary><p>Não. Consórcio não cobra juros, e este plano não tem taxa de adesão. Você paga a taxa de administração e o fundo de reserva, informados por escrito antes da assinatura.</p></details>
-    <details><summary>O que é a meia parcela?</summary><p>Até ser contemplado, você paga metade da parcela cheia. Quando for contemplado, a parcela é recalculada sobre o saldo que falta, então ela aumenta. Na simulação a gente mostra os dois valores, antes e depois da contemplação.</p></details>
-    <details><summary>Quando eu recebo o crédito?</summary><p>Na contemplação, que acontece por sorteio mensal ou por lance. Não existe data garantida. O lance pode antecipar, e a gente te explica como funciona.</p></details>
-    <details><summary>Como eu pago as parcelas daqui?</summary><p>As parcelas são em reais, pagas direto para a administradora. Você nunca paga para a conta de uma pessoa.</p></details>
-    <details><summary>Posso usar o crédito para qualquer imóvel?</summary><p>Você escolhe o imóvel no Brasil, dentro das regras da administradora: casa, apartamento, terreno, construção ou reforma.</p></details>
+    <div class="sec-head rv">
+      <div><span class="eyebrow">Blog</span><h2>Para decidir <em>com calma.</em></h2></div>
+      <p>Guias diretos, em português, para quem mora nos EUA e quer entender o consórcio antes de entrar. <a href="blog/">Ver todos os artigos</a></p>
+    </div>
+    <div class="posts" id="posts"><a class="post rv" href="blog/consorcio-de-imovel-morando-nos-eua/"><img src="img/cover-morando-nos-eua.jpg" alt="Cristo Redentor sobre o Rio de Janeiro" width="1200" height="630" loading="lazy"><div><small>22 de dezembro de 2026 · 7 min de leitura</small><h3>Consórcio de imóvel morando nos EUA: como funciona, passo a passo</h3><p>Dá para fazer consórcio de imóvel no Brasil morando nos Estados Unidos? Veja o que é preciso, como pagar daqui e os cuidados antes de assinar.</p><span class="more">Ler artigo →</span></div></a><a class="post rv" href="blog/consorcio-ou-financiamento/"><img src="img/cover-consorcio-ou-financiamento.jpg" alt="Miniatura de casa com chaves sobre a mesa" width="1200" height="630" loading="lazy"><div><small>22 de dezembro de 2026 · 6 min de leitura</small><h3>Consórcio ou financiamento: o que vale mais para quem ganha em dólar</h3><p>Comparação honesta entre consórcio e financiamento imobiliário no Brasil para quem mora nos EUA, com uma conta de exemplo.</p><span class="more">Ler artigo →</span></div></a><a class="post rv" href="blog/lance-no-consorcio/"><img src="img/cover-lance.jpg" alt="Chave na fechadura de uma porta" width="1200" height="630" loading="lazy"><div><small>22 de dezembro de 2026 · 5 min de leitura</small><h3>Lance no consórcio: o que é, os tipos e como usar a seu favor</h3><p>Lance livre, fixo, embutido e misto: entenda como cada um funciona e como o lance pode antecipar a sua contemplação.</p><span class="more">Ler artigo →</span></div></a></div>
   </div>
 </section>
 
+<!-- FAQ -->
+<section class="faq" id="duvidas">
+  <div class="wrap faq-grid">
+    <div class="rv">
+      <span class="eyebrow">Dúvidas</span>
+      <h2 style="margin-top:18px">O que todo mundo <em>pergunta</em> antes de entrar.</h2>
+      <p class="lead" style="margin-top:22px">Não achou a sua? <a href="https://wa.me/14752069136" data-wa="Olá! Tenho uma dúvida sobre o consórcio.">Pergunte no WhatsApp</a>.</p>
+    </div>
+    <div class="rv">
+      <details><summary>Posso fazer consórcio morando nos Estados Unidos?<i></i></summary><p>Sim. A proposta, a assinatura e o acompanhamento são feitos a distância. Na simulação a gente confirma com a administradora quais documentos são pedidos no seu caso.</p></details>
+      <details><summary>Consórcio tem juros?<i></i></summary><p>Não. Os custos do consórcio são a taxa de administração e o fundo de reserva, diluídos nas parcelas e informados no contrato antes de você assinar. A parcela e o crédito também são reajustados periodicamente por um índice previsto no contrato.</p></details>
+      <details><summary>O que é a meia parcela?<i></i></summary><p>Até ser contemplado, você paga metade da parcela. Depois da contemplação, a parcela é recalculada sobre o saldo que falta pagar. A gente mostra esse valor na simulação.</p></details>
+      <details><summary>Quando eu recebo a carta de crédito?<i></i></summary><p>Na contemplação, que acontece todo mês por sorteio ou por lance. Ninguém pode garantir a data. Oferecer um lance pode antecipar a sua contemplação.</p></details>
+      <details><summary>O que é lance?<i></i></summary><p>É um valor que você oferece para tentar ser contemplado antes. Quem oferece o maior lance no mês, dentro das regras do grupo, é contemplado. As regras de lance são explicadas antes de você assinar.</p></details>
+      <details><summary>Eu pago em dólar ou em reais?<i></i></summary><p>A parcela é em reais. O valor em dólar que mostramos é uma referência pelo câmbio do dia, e muda conforme a cotação.</p></details>
+      <details><summary>E se eu precisar sair do grupo?<i></i></summary><p>É possível desistir. O valor pago é devolvido conforme as regras do contrato e da legislação do consórcio, normalmente quando a sua cota for sorteada ou ao fim do grupo. A gente explica isso antes da assinatura.</p></details>
+      <details><summary>Quem administra o consórcio?<i></i></summary><p>Os grupos são de uma administradora autorizada e fiscalizada pelo Banco Central do Brasil. O nome dela, as regras do grupo e todas as taxas vêm na proposta e no contrato.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL -->
+<div class="final">
+  <div class="wrap">
+    <div class="final-box rv">
+      <h2>A sua casa no Brasil começa com <em class="gold">uma conversa.</em></h2>
+      <a class="btn btn-gold" href="https://wa.me/14752069136" data-wa="Olá! Vim pelo site da Multi+ USA e quero fazer uma simulação.">Falar no WhatsApp
+        <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10h12M11 5l5 5-5 5"/></svg></a>
+    </div>
+  </div>
+</div>
+</main>
+
 <footer>
   <div class="wrap">
-    <p><b>Multimais USA</b> · Atendimento nos EUA da Multi+ Seguros e Soluções Financeiras. Consórcios administrados pela HS Consórcios (Grupo Herval), administradora autorizada pelo Banco Central do Brasil. Atendimento em Brookfield, CT, EUA · WhatsApp +1 (475) 206-9136.</p>
-    <p>Consórcio de imóveis. Sem juros, com taxa de administração e fundo de reserva. A contemplação ocorre por sorteio ou lance e não tem data garantida. Valores e condições sujeitos à análise e ao contrato da administradora. Isto não é um investimento.</p>
+    <div class="foot">
+      <div>
+        <img src="assets/logo-white-web.png" alt="Multi+ USA" width="217" height="40" loading="lazy">
+        <p style="margin:0;max-width:320px">Consórcio de imóveis no Brasil para brasileiros que moram nos Estados Unidos.</p>
+      </div>
+      <div><h4>Consórcio</h4><ul><li><a href="#por-que">Por que consórcio</a></li><li><a href="#simulador">Simulador</a></li><li><a href="#como-funciona">Como funciona</a></li><li><a href="#duvidas">Dúvidas</a></li><li><a href="blog/">Blog</a></li></ul></div>
+      <div><h4>Contato</h4><ul><li><a href="https://wa.me/14752069136" data-wa="Olá! Vim pelo site da Multi+ USA.">WhatsApp (475) 206-9136</a></li><li><a href="https://www.instagram.com/multimaisusa/" rel="noopener">Instagram @multimaisusa</a></li><li>Brookfield, CT</li></ul></div>
+      <div><h4>Legal</h4><ul><li><a href="privacidade/">Política de Privacidade</a></li></ul></div>
+    </div>
+    <div class="legal">
+      <p style="margin:0">Consórcio de imóveis. A contemplação acontece por sorteio ou lance, sem data garantida. Meia parcela até a contemplação; depois dela, a parcela é recalculada sobre o saldo devedor. Os custos do consórcio são a taxa de administração e o fundo de reserva, informados no contrato; parcela e crédito são reajustados periodicamente por índice previsto no contrato. Valores, prazos e condições dependem da tabela vigente da administradora e da disponibilidade de cotas. Conversão para dólar aproximada, pelo câmbio de 22/12/2026 (US$ 1 = R$ 5,671), sujeita à variação cambial.</p>
+      <p style="margin:0">© <span id="yr">2026</span> Multi+ USA. Multi+ é marca da Multi+ Seguros e Soluções Financeiras, usada com autorização.</p>
+    </div>
   </div>
 </footer>
 
+<a class="wa-float" href="https://wa.me/14752069136" data-wa="Olá! Vim pelo site da Multi+ USA." aria-label="Falar no WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.6 14.2c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.1-1.9-.1-.4-.1-1-.3-1.7-.6-3-1.3-4.9-4.3-5-4.5-.1-.2-1.2-1.6-1.2-3s.8-2.2 1-2.5c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .7.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.5.5c-.2.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.2.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.6.3.1.3.1.8-.2 1.6z"/></svg></a>
+<div class="mbar"><a class="btn btn-line" href="#simulador">Simular</a><a class="btn btn-gold" href="https://wa.me/14752069136" data-wa="Olá! Vim pelo site da Multi+ USA.">WhatsApp</a></div>
+
 <script>
-{
-  const WHATSAPP = '14752069136';
-  const f = document.getElementById('f');
-  const ok = document.getElementById('ok');
-  const val = n => (f.querySelector(`[name="${n}"]:checked`) || {}).value || '';
-  f.addEventListener('submit', e => {
-    e.preventDefault();
-    const nome = document.getElementById('nome').value.trim();
-    if (!nome) { document.getElementById('nome').focus(); return; }
-    const msg = `Olá! Quero minha simulação de consórcio.\nNome: ${nome}\nEstado: ${document.getElementById('estado').value || '-'}\nValor da carta: ${val('valor') || '-'}\nQuando quero comprar: ${val('quando') || '-'}\nTenho CPF: ${document.getElementById('cpf').value || '-'}`;
-    ok.style.display = 'block';
-    if (!WHATSAPP) { ok.textContent = 'Obrigado, ' + nome + '! (Prévia: o número de WhatsApp ainda será configurado.)'; return; }
-    const url = 'https://wa.me/' + WHATSAPP + '?text=' + encodeURIComponent(msg);
-    ok.innerHTML = '';
-    const a = document.createElement('a'); a.href = url; a.target = '_blank'; a.rel = 'noopener';
-    a.textContent = 'Abrir o WhatsApp e enviar'; a.style.color = '#efb92f'; a.style.fontWeight = '700';
-    ok.append('Pronto, ' + nome + '! ', a);
-    f.reset();
+(function(){
+  var WA="14752069136", FX=5.671;
+  // Optional: paste a GoHighLevel inbound webhook URL here to also save each lead in the CRM.
+  var LEAD_WEBHOOK="";
+  var T=[[100000,341.50],[200000,615.00],[300000,922.50],[400000,1230.00],[500000,1397.50],[800000,2236.00],[1000000,2795.00]];
+  var brl=function(n,d){return n.toLocaleString("pt-BR",{minimumFractionDigits:d,maximumFractionDigits:d})};
+  var short=function(v){return v>=1e6?"R$ 1 milhão":"R$ "+(v/1000)+" mil"};
+  var wa=function(t){return "https://wa.me/"+WA+"?text="+encodeURIComponent(t)};
+  document.querySelectorAll("[data-wa]").forEach(function(a){a.href=wa(a.getAttribute("data-wa"))});
+
+  // header + menu
+  var hdr=document.getElementById("hdr"),nav=document.getElementById("nav"),mb=document.getElementById("menuBtn");
+  addEventListener("scroll",function(){hdr.classList.toggle("scrolled",scrollY>20)},{passive:true});
+  mb.addEventListener("click",function(){var o=nav.classList.toggle("open");mb.setAttribute("aria-expanded",o)});
+  nav.querySelectorAll("a").forEach(function(a){a.addEventListener("click",function(){nav.classList.remove("open");mb.setAttribute("aria-expanded","false")})});
+
+  // simulator
+  var r=document.getElementById("range"),pills=document.getElementById("pills"),tb=document.getElementById("tbody");
+  T.forEach(function(row,i){
+    var b=document.createElement("button");b.type="button";b.textContent=short(row[0]);b.onclick=function(){r.value=i;upd()};pills.appendChild(b);
+    tb.insertAdjacentHTML("beforeend","<tr><td>R$ "+brl(row[0],0)+"</td><td>R$ "+brl(row[1],2)+"</td><td>US$ "+brl(row[1]/FX,0)+"</td></tr>");
   });
-}
+  function upd(){
+    var i=+r.value,row=T[i],usd=Math.round(row[1]/FX);
+    r.style.setProperty("--p",(i/6*100)+"%");
+    document.getElementById("credit").innerHTML="<small>R$</small>"+brl(row[0],0);
+    document.getElementById("usd").innerHTML="US$ "+brl(usd,0)+"<small>/mês</small>";
+    document.getElementById("brl").textContent="R$ "+brl(row[1],2)+" por mês";
+    [].forEach.call(pills.children,function(b,j){b.setAttribute("aria-pressed",j===i)});
+    document.getElementById("simWa").href=wa("Olá! Fiz a simulação no site da Multi+ USA: carta de crédito de R$ "+brl(row[0],0)+", meia parcela de R$ "+brl(row[1],2)+" (cerca de US$ "+usd+"/mês). Quero receber a simulação completa.");
+  }
+  r.addEventListener("input",upd);upd();
+
+  // lead form
+  var f=document.getElementById("leadForm");
+  f.addEventListener("submit",function(e){
+    e.preventDefault();
+    if(f.site.value)return;
+    var ok=true;
+    ["nome","whatsapp","estado","credito"].forEach(function(n){var el=f[n],bad=!el.value.trim()||(n==="whatsapp"&&el.value.replace(/\D/g,"").length<10);el.closest(".field").classList.toggle("err",bad);if(bad&&ok){el.focus();ok=false}});
+    if(ok&&!f.ok.checked){f.ok.focus();ok=false}
+    if(!ok)return;
+    var d={nome:f.nome.value.trim(),whatsapp:f.whatsapp.value.trim(),estado:f.estado.value,credito:f.credito.value,origem:"multimaisusa.com"};
+    if(LEAD_WEBHOOK){try{fetch(LEAD_WEBHOOK,{method:"POST",mode:"no-cors",headers:{"Content-Type":"application/json"},body:JSON.stringify(d),keepalive:true})}catch(x){}}
+    location.href=wa("Olá! Quero uma simulação de consórcio de imóvel.\n\nNome: "+d.nome+"\nWhatsApp: "+d.whatsapp+"\nMoro em: "+d.estado+"\nCarta de crédito: "+d.credito);
+  });
+
+  // reveal
+  if("IntersectionObserver" in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add("in");io.unobserve(en.target)}})},{rootMargin:"0px 0px -8% 0px"});
+    document.querySelectorAll(".rv").forEach(function(el){io.observe(el)});
+  } else document.querySelectorAll(".rv").forEach(function(el){el.classList.add("in")});
+  document.getElementById("yr").textContent=new Date().getFullYear();
+})();
 </script>
-<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
 </body>
 </html>
